@@ -37,10 +37,3 @@ jobs:
 
       - name: Build with Gradle
         run: ./gradlew build --warn --full-stacktrace
-
-      - name: Upload Artifacts
-        uses: actions/upload-artifact@v7
-        with:
-          name: build-libs
-          path: build/libs
-          retention-days: 3
